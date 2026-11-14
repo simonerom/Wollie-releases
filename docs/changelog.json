@@ -1,5 +1,34 @@
 [
   {
+    "id": "ios-182",
+    "kind": "ios",
+    "title": "Build 182",
+    "date": "2026-11-14",
+    "summary": "Private cards and roomier previews on iPhone and Mac.",
+    "sections": [
+      {
+        "title": "What’s new",
+        "items": [
+          "In Solo, save credentials in an encrypted private card. Wollie can suggest a title and note. Enter the username and password in the card. On a paired box, this feature requires private card support on the box. In Solo, cards stay on this device and are excluded from Apple backups. Keep a separate copy of your credentials.",
+          "On Mac, save or print a PDF from its preview. The email confirmation window gives you more room to read the message and check its recipients."
+        ],
+        "ordered": false
+      },
+      {
+        "title": "What to try",
+        "items": [
+          "If you are using build 171, open TestFlight and tap Update. Reopen a conversation and, if you use a box, check that it is still connected.",
+          "In Solo or with a compatible box, ask Wollie to save your printer credentials. Use sample credentials. After setting the unlock phrase, lock your device and reopen the card. Try Face ID or Touch ID if available."
+        ],
+        "ordered": true
+      }
+    ],
+    "get": {
+      "label": "Join the TestFlight beta",
+      "url": "https://testflight.apple.com/join/kft9Hhv3"
+    }
+  },
+  {
     "id": "ios-171",
     "kind": "ios",
     "title": "Build 171",
