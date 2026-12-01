@@ -1,5 +1,46 @@
 [
   {
+    "id": "ios-185",
+    "kind": "ios",
+    "title": "Build 185",
+    "date": "2026-12-01",
+    "summary": "Email attachments and improvements for iPhone and Mac.",
+    "sections": [
+      {
+        "title": "What’s new",
+        "items": [
+          "Email review shows each attachment’s name and size alongside editable recipients, CC, subject and message, in a larger, more readable layout.",
+          "With an updated box, ask Wollie to attach files uploaded in chat, generated files or kept documents. A missing, changed or no-longer-accessible file stops the send and reports an error.",
+          "Private cards on Mac keep the unlock-phrase field and button visible while you type.",
+          "ZIP attachments open Save a Copy directly. Document handling on Mac has also improved."
+        ],
+        "ordered": false
+      },
+      {
+        "title": "What to test",
+        "items": [
+          "With a box that supports outgoing attachments, upload a document and ask Wollie to attach it to an email. Check the name, size, recipients and text before confirming. For a live test, send to your own mailbox and check the attachment in Sent too.",
+          "Before sending, ask to replace or remove an attachment: the review should update. Cancelling must not send an email.",
+          "On iPhone and Mac, check the To, CC, subject and message fields, including with large text.",
+          "On Mac, type your private-card unlock phrase: the form should stay open. On iPhone, check the keyboard and Face ID/Touch ID when already configured.",
+          "Open a ZIP from chat and save or cancel: no empty preview should appear."
+        ],
+        "ordered": true
+      },
+      {
+        "title": "Compatibility",
+        "items": [
+          "Email features require a mailbox configured on the box and box software with outgoing attachment support. This build does not add email to Solo mode. No new Raspberry Pi image is required."
+        ],
+        "ordered": false
+      }
+    ],
+    "get": {
+      "label": "Join the TestFlight beta",
+      "url": "https://testflight.apple.com/join/kft9Hhv3"
+    }
+  },
+  {
     "id": "ios-182",
     "kind": "ios",
     "title": "Build 182",
