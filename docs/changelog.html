@@ -118,6 +118,19 @@
 
 <main class="wrap" id="main">
 
+<article class="entry ios" id="ios-186">
+  <p class="meta"><span class="tag">iPhone app</span><time datetime="2026-12-06">6 December 2026</time></p>
+  <h2><a class="anchor" href="#ios-186">Build 186</a></h2>
+  <p class="summary">More complete crypto checks and read-only swap estimates.</p>
+  <h3>What’s new</h3>
+  <ul><li>Analysis now includes the 40-week SMA from complete UTC weeks, with its reference close and date. Missing weeks and insufficient history are explicit.</li><li>Ask for a saved wallet’s transactions from a date. Results are paged and state their chain, category and actual coverage.</li><li>Polygon, Base and Arbitrum balances can use public nodes when explorers block requests. This fallback covers CoinGecko-listed tokens.</li><li>On the box, request read-only Uniswap estimates. Without a key: direct Ethereum V3 pools; with a Uniswap key in the box’s Markets settings: supported official routing. Source, known fees, gas scope and freshness are explicit.</li><li>Checks identify missing networks or data, the last successful read and any carried saved balances. Claude sign-in results are also read correctly on the box.</li></ul>
+  <h3>What to test</h3>
+  <ol><li>Ask for the weekly SMA40 of BTC, ETH or SUI; check the last completed week’s date.</li><li>Request wallet transactions from a date and check continuation pages and stated limits.</li><li>Refresh Polygon, Base and Arbitrum wallet balances. Incomplete reads must not appear as zero balances.</li><li>On the box, ask how much WBTC a small amount of ETH would receive on Ethereum. Check source, quantities, route limits and missing costs. This is only an estimate.</li><li>If you use Claude, try a fresh sign-in from the Brain page.</li></ol>
+  <h3>Compatibility</h3>
+  <ul><li>New box features require box update 0.7.9. Quotes never sign or execute trades. Keyless estimates do not search multihop routes or include full swap gas. History does not yet support Bitcoin extended keys, manual exchanges, BNB, IoTeX or Solana; explorer access can also limit other networks. No new Raspberry Pi image is needed.</li></ul>
+  <p class="get"><a href="https://testflight.apple.com/join/kft9Hhv3">Join the TestFlight beta &rarr;</a> · <a href="https://simonerom.github.io/Wollie-releases/changelog.html#ios-186">Link to this entry</a></p>
+</article>
+
 <article class="entry box" id="box-0.7.9">
   <p class="meta"><span class="tag">Box update</span><time datetime="2026-12-06">6 December 2026</time></p>
   <h2><a class="anchor" href="#box-0.7.9">Box update 0.7.9</a></h2>
