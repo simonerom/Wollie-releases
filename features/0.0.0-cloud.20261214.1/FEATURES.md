@@ -1,90 +1,89 @@
 <!-- wollie-features: 0.0.0-cloud.20261214.1 -->
-# Wollie · Guida alle funzioni
+# Wollie · Feature guide
 
-Questa guida accompagna la versione del server. Ogni sezione descrive una funzione
-o un’app. L’installazione, le autorizzazioni e i servizi collegati determinano
-quali funzioni sono disponibili per la persona che fa la domanda.
+This guide describes the features of this server release. The apps you install,
+your permissions and the services you connect determine what you can use.
 
 ## chat
-La conversazione può partire da una domanda, un messaggio precedente o un allegato. Si può dettare una richiesta, rivedere la risposta e chiedere una versione diversa.
+A conversation can start with a question, a previous message or an attachment. You can dictate a request, review the answer and ask for a different version.
 
 ## cloud
-In Wollie Cloud la famiglia condivide il budget mensile. Anche un lavoro AI può consumare token. Il nome del profilo si può cambiare senza cambiare identità.
+Your family shares a monthly token allowance in Wollie Cloud. Scheduled AI jobs can also use tokens. Changing your display name keeps your profile and permissions intact.
 
 ## family
-In Io → Famiglia si controllano ruoli e permessi. Il proprietario gestisce gli accessi. Un secondo dispositivo della stessa persona usa il suo profilo.
+Open Me → Family to review roles and permissions. The owner manages access. You can use the same profile on a second device.
 
 ## files
-Da un manuale PDF si possono trovare pagine e passaggi anche oltre le prime 40 pagine. Da dati o appunti si possono creare PDF, Word, Excel e CSV, oppure raccogliere più file in uno ZIP.
+Search a PDF manual for pages and passages beyond the first 40 pages. Turn notes and data into PDF, Word, Excel or CSV files, or bundle several files into a ZIP archive.
 
 ## images
-Una foto di uno scontrino o la scansione di una fattura può diventare un riepilogo di importo, data e scadenza. I dati importanti vanno ricontrollati.
+Upload a photo of a receipt or a scanned invoice to extract the amount, date and payment deadline. Double-check important details against the original.
 
 ## documents
-Documenti permette di conservare su richiesta gli originali, ritrovarli e confrontarli. Esempio pratico è riunire più bollette e confrontare periodi e importi.
+Ask Documents to keep originals, find them later and compare them. For example, collect several utility bills and compare their billing periods and amounts.
 
 ## memory
-Si possono ricordare, cercare, correggere e dimenticare preferenze e informazioni utili. Le password vanno tenute fuori dalla chat.
+Ask Wollie to remember, find, correct or forget useful facts and preferences. Keep passwords out of chat.
 
 ## confirmations
-Le proposte in attesa si possono rivedere e, quando previsto, correggere prima di confermare o annullare. Una proposta ancora in attesa non è un’azione eseguita.
+Review pending proposals, edit them where supported, then confirm or cancel. A pending proposal still needs approval before it can run.
 
 ## ledger
-Attività mostra le operazioni registrate e gli eventuali problemi.
+Activity shows recorded operations and any problems they encountered.
 
 ## scheduler
-Un lavoro AI esegue un controllo una tantum o periodico, nei limiti del piano e delle autorizzazioni. Può segnalare solo le novità rilevanti.
+Schedule a one-time or recurring AI check within your plan and permissions. Ask Wollie to tell you only about relevant changes.
 
 ## notify
-Wollie può consegnare messaggi e file in chat. Gli avvisi sul dispositivo dipendono dalle impostazioni delle notifiche.
+Wollie can deliver messages and files in chat. Device alerts depend on your notification settings.
 
 ## reminders
-Promemoria avvisa a una data e ora, anche con ricorrenze. Un avviso fisso non occupa un posto tra i lavori AI.
+Schedule a reminder for a specific date and time or set it to repeat. A fixed reminder uses no AI job slot.
 
 ## projects
-Progetti raccoglie fatti, documenti e istruzioni per un obiettivo. Per un viaggio si possono riunire le prenotazioni e ricavarne un itinerario con orari e indirizzi.
+Keep facts, documents and instructions together in Projects. For a trip, collect reservations and turn them into an itinerary with times and addresses.
 
 ## email
-Posta richiede una casella collegata. Permette di cercare e riassumere messaggi e scaricare allegati.
+Connect a mailbox to search and summarize messages and download attachments.
 
 ## monitor_mail
-Un lavoro AI autorizzato può controllare periodicamente la posta, individuare scadenze negli allegati e segnalare solo quelle nuove.
+An authorized AI job can check your inbox regularly, find deadlines in attachments and alert you only to new ones.
 
 ## compose
-Con i permessi di invio si possono preparare risposte, allegare file e rivedere le proposte di invio.
+With permission to send mail, you can draft replies, attach files and review messages before sending.
 
 ## diet
-Dieta permette di registrare pasti e nutrienti nel proprio diario. Il catalogo degli alimenti salvati è condiviso con la famiglia.
+Log meals and nutrients in your personal food diary. Your family shares the catalog of saved foods.
 
 ## portfolio
-Portafoglio crypto riunisce posizioni e piani per asset. Da indirizzi pubblici può leggere saldi e transazioni sulle reti supportate con servizi online abilitati.
+Track crypto holdings and plans by asset. With online services enabled, you can look up balances and transactions for public addresses on supported networks.
 
 ## argo
-Argo collega il registro scolastico didUP per consultare classi, orari, lezioni, appello, eventi, bacheca, verifiche e voti delle scuole collegate.
+Connect your schools in Argo to check classes, timetables, lessons, attendance, events, notices, assessments and grades in didUP.
 
 ## argo_write
-Le modifiche supportate, come argomenti ed eventi, passano da una proposta da verificare e confermare in app.
+Review and confirm supported changes, such as lesson topics and events, in the app before Wollie sends them to didUP.
 
 ## private_cards
-Schede private permette di custodire e copiare credenziali nella scheda protetta. I segreti si digitano solo nella scheda.
+Use Private Cards to store and copy credentials. Enter secrets only inside the protected card.
 
 ## calendar
-Calendario permette di consultare gli appuntamenti dei calendari collegati.
+Check appointments on connected calendars.
 
 ## weather
-Meteo offre previsioni locali, anche ora per ora.
+Get local forecasts, including hourly conditions.
 
 ## news
-Notizie permette di seguire le fonti e gli argomenti configurati.
+Follow the news sources and topics you choose.
 
 ## markets
-Mercati offre dati finanziari per gli strumenti supportati.
+Look up financial data for supported instruments.
 
 ## shelly
-Shelly permette di controllare lo stato dei dispositivi domestici configurati e consultare le misure disponibili.
+Check the status and available measurements of configured Shelly home devices.
 
 ## tuya
-Tuya permette di consultare lo stato dei dispositivi domestici collegati.
+Check the status of connected Tuya home devices.
 
 ## web
-La consultazione di pagine web dipende dagli strumenti e dai permessi della conversazione.
+Access to web pages depends on the tools and permissions available in the conversation.
