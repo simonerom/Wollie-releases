@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Install in Wollie</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:#1a1b2e;background:linear-gradient(#efedfc,#fafafe);font:16px/1.5 system-ui,sans-serif;min-height:100vh}
+main{width:min(100%,536px);margin:auto;padding:clamp(24px,8vh,92px) 18px 34px}
+header{display:flex;align-items:center;gap:10px;font:700 24px Georgia,serif;margin:0 6px 24px}
+section{padding:clamp(20px,5vw,36px);border:1px solid #e4e6f0;border-radius:22px;background:white;box-shadow:0 10px 38px #21145c0a}
+h1{font-size:clamp(25px,6vw,32px);line-height:1.2;letter-spacing:-.03em;margin:0}
+h2{font-size:17px;margin:0}
+p{margin:10px 0 16px;color:#565b75}
+a{color:#463ab5;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid #7567f0;outline-offset:3px}
+dl{background:#f6f7fb;padding:14px 16px;border-radius:13px;margin:22px 0}
+dt{font-weight:600;font-size:13px;color:#5a607b}
+dd{font:15px/1.5 ui-monospace,Menlo,monospace;margin:2px 0 0;overflow-wrap:anywhere;user-select:all}
+dd+dt{margin-top:12px}
+#open{display:block;text-align:center;padding:13px;background:#5749dc;border-radius:12px;color:#fff;text-decoration:none;font-weight:650}
+#open:hover{background:#3b2fa8}
+.manual{padding-top:22px;margin-top:24px;border-top:1px solid #e4e6f0}
+.manual p,footer{font-size:15px}
+footer{text-align:center;margin:20px auto;color:#5a607b}
+button{color:#463ab5;background:none;border:none;text-decoration:underline;text-underline-offset:3px;font:inherit;cursor:pointer;padding:7px}
+</style>
+<script defer src="./install.js"></script>
+</head>
+<body>
+<main>
+<header><svg width="35" height="35" viewBox="0 0 32 32" aria-hidden="true">
+<rect width="32" height="32" rx="7" fill="#5b4de8"/><circle cx="16" cy="13" r="4.6" fill="white"/>
+<path d="M7 27c1.6-5.2 5-7.8 9-7.8s7.4 2.6 9 7.8z" fill="#d98324"/></svg> Wollie</header>
+<section>
+<h1>Install in Wollie</h1>
+<p id="invalid">This link needs a GitHub repository and a release version. Ask the developer for the complete installation link.</p>
+<noscript>Enable JavaScript to open the link, or enter the repository and version in Wollie under Apps → Discover → Install from GitHub.</noscript>
+<div id="release" hidden>
+<p>Check the publisher and permissions in Wollie before you confirm. Only install apps from sources you trust.</p>
+<dl>
+<dt>GitHub repository</dt><dd id="repository"></dd>
+<dt>Version</dt><dd id="version"></dd>
+</dl>
+<a id="open">Open in Wollie</a>
+<div class="manual">
+<h2>Didn’t open?</h2>
+<p>Use Wollie build 193 or later. You can also open <strong>Apps → Discover → Install from GitHub</strong> and enter the repository and version above.</p>
+<a id="github" rel="noreferrer">View release on GitHub ↗</a>
+</div>
+</div>
+</section>
+<footer><a href="https://github.com/simonerom/Wollie-SDK#add-an-install-button">Developer guide</a>
+<button id="copy" type="button" hidden>Copy README button</button>
+<div role="status" id="status"></div></footer>
+</main>
+</body>
+</html>
